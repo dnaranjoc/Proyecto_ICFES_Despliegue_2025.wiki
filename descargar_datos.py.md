@@ -18,5 +18,19 @@ pip install -r requirements.txt
 Por defecto, el script guarda los datos combinados en la carpeta data/ con el nombre datos.csv:
 
 ```kotlin 
-data/ └── datos.csv 
+data/ 
+└── datos.csv 
+```
+
+## 🚀 Ejecución
+
+Ejecuta el script desde la terminal indicando los códigos de los conjuntos de datos que deseas descargar.
+Cada código se pasa como un argumento con el formato:
+
+<periodo>=<codigo_dataset>
+
+Ejemplo:
+
+```bash
+python descargar_datos.py 2020-1=a8xr-en99 2020-2=rnvb-vnyh
 ```
